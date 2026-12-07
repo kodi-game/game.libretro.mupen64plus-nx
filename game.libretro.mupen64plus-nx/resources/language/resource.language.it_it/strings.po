@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: game.libretro.mupen64plus-nx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-10-24 05:17+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 11:08+0000\n"
+"Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-mupen64plus-nx/it_it/>\n"
 "Language: it_it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - Nintendo 64 (Mupen64Plus-Next)"
@@ -83,7 +83,7 @@ msgstr "Emulazione LOD"
 
 msgctxt "#30015"
 msgid "Framebuffer Emulation"
-msgstr "Emulazione Framebuffer"
+msgstr "Emulazione framebuffer"
 
 msgctxt "#30016"
 msgid "Copy auxiliary buffers to RDRAM"
@@ -103,7 +103,7 @@ msgstr "Modalità sfondo"
 
 msgctxt "#30020"
 msgid "Hardware per-pixel lighting"
-msgstr "Illuminazione per-pixel hardware"
+msgstr "Illuminazione per pixel hardware"
 
 msgctxt "#30021"
 msgid "Continuous texrect coords"
@@ -123,7 +123,7 @@ msgstr "Texrect 2D a risoluzione nativa"
 
 msgctxt "#30025"
 msgid "Less accurate blending mode"
-msgstr "Modalità blending meno precisa"
+msgstr "Modalità di fusione meno accurata"
 
 msgctxt "#30026"
 msgid "GPU shader depth write"
@@ -147,7 +147,7 @@ msgstr "Overscan"
 
 msgctxt "#30031"
 msgid "Overscan Offset (Top)"
-msgstr "Offset overscan (Superiore)"
+msgstr "Offset overscan (superiore)"
 
 msgctxt "#30032"
 msgid "Overscan Offset (Left)"
@@ -159,7 +159,7 @@ msgstr "Offset overscan (Destra)"
 
 msgctxt "#30034"
 msgid "Overscan Offset (Bottom)"
-msgstr "Offset overscan (Inferiore)"
+msgstr "Offset overscan (inferiore)"
 
 msgctxt "#30035"
 msgid "Max High-Res VRAM Limit"
@@ -191,11 +191,11 @@ msgstr "Usa compressione cache texture ad alta risoluzione"
 
 msgctxt "#30042"
 msgid "Use High-Res Full Alpha Channel"
-msgstr "Usa canale Alpha completo per alta risoluzione"
+msgstr "Usa canale alfa completo ad alta risoluzione"
 
 msgctxt "#30043"
 msgid "Use enhanced Texture Storage"
-msgstr "Usa memoria texture avanzata"
+msgstr "Usa archiviazione texture avanzata"
 
 msgctxt "#30044"
 msgid "Use alternative method for High-Res Checksums"
@@ -227,7 +227,7 @@ msgstr "Framerate"
 
 msgctxt "#30051"
 msgid "VI Refresh (Overclock)"
-msgstr "Aggiornamento VI (Overclock)"
+msgstr "Aggiornamento VI (overclock)"
 
 msgctxt "#30052"
 msgid "Disable Expansion Pak"
@@ -275,19 +275,19 @@ msgstr "Controlli pulsanti C indipendenti"
 
 msgctxt "#30063"
 msgid "Player 1 Pak"
-msgstr "Pak Giocatore 1"
+msgstr "Pak giocatore 1"
 
 msgctxt "#30064"
 msgid "Player 2 Pak"
-msgstr "Pak Giocatore 2"
+msgstr "Pak giocatore 2"
 
 msgctxt "#30065"
 msgid "Player 3 Pak"
-msgstr "Pak Giocatore 3"
+msgstr "Pak giocatore 3"
 
 msgctxt "#30066"
 msgid "Player 4 Pak"
-msgstr "Pak Giocatore 4"
+msgstr "Pak giocatore 4"
 
 msgctxt "#30067"
 msgid "Enable color buffer copy from RDRAM"
@@ -311,279 +311,279 @@ msgstr "Nascondi overscan"
 
 msgctxt "#30086"
 msgid "Select a RDP Plugin, use Angrylion (if available) for best compability, GLideN64 for Performance"
-msgstr ""
+msgstr "Seleziona un plugin RDP: usa Angrylion (se disponibile) per la migliore compatibilità, GLideN64 per le prestazioni"
 
 msgctxt "#30087"
 msgid "Angrylion"
-msgstr ""
+msgstr "Angrylion"
 
 msgctxt "#30088"
 msgid "ParaLLEl-RDP"
-msgstr ""
+msgstr "ParaLLEl-RDP"
 
 msgctxt "#30089"
 msgid "GLideN64"
-msgstr ""
+msgstr "GLideN64"
 
 msgctxt "#30090"
 msgid "Select the R4300 CPU Backend, use Interpreter for best compability"
-msgstr ""
+msgstr "Seleziona il backend della CPU R4300: usa interprete per la migliore compatibilità"
 
 msgctxt "#30091"
 msgid "Pure Interpreter"
-msgstr ""
+msgstr "Interprete puro"
 
 msgctxt "#30092"
 msgid "Cached Interpreter"
-msgstr ""
+msgstr "Interprete con cache"
 
 msgctxt "#30093"
 msgid "Dynarec"
-msgstr ""
+msgstr "Dynarec"
 
 msgctxt "#30094"
 msgid "Select a RSP Plugin, use HLE for best performance, ParaLLEl for best LLE Performance and CXD4 as LLE fallback"
-msgstr ""
+msgstr "Seleziona un plugin RSP: usa HLE per le migliori prestazioni, ParaLLEl per le migliori prestazioni LLE e CXD4 come ripiego LLE"
 
 msgctxt "#30095"
 msgid "ParaLLEl"
-msgstr ""
+msgstr "ParaLLEl"
 
 msgctxt "#30096"
 msgid "CXD4"
-msgstr ""
+msgstr "CXD4"
 
 msgctxt "#30097"
 msgid "HLE"
-msgstr ""
+msgstr "HLE"
 
 msgctxt "#30098"
 msgid "Enable Frame duplication to improve smoothing on low-end. Different from frameskip."
-msgstr ""
+msgstr "Abilita la duplicazione dei fotogrammi per migliorare la fluidità sui dispositivi poco potenti. Diversa dal salto dei fotogrammi."
 
 msgctxt "#30099"
 msgid "Fullspeed will enforce Count per Op 1 and FBEmu settings, this will break some games!"
-msgstr ""
+msgstr "Fullspeed imporrà Count per Op 1 e le impostazioni FBEmu: questo romperà alcuni giochi!"
 
 msgctxt "#30100"
 msgid "Select a VI Refresh clock, Auto does not impact behaviour, other values override CountPerScanline."
-msgstr ""
+msgstr "Seleziona un clock di aggiornamento VI; auto non influisce sul comportamento, gli altri valori sostituiscono CountPerScanline."
 
 msgctxt "#30101"
 msgid "Force disable Expansion Pak (might improve performance for some games while reducing emulation accuracy, will break games that require it)."
-msgstr ""
+msgstr "Forza la disabilitazione dell'Expansion Pak (può migliorare le prestazioni di alcuni giochi riducendo l'accuratezza dell'emulazione; rompe i giochi che lo richiedono)."
 
 msgctxt "#30102"
 msgid "(HACK) Ignore emulated TLB Exceptions, this might fix some broken romhacks. This option might be removed in the future."
-msgstr ""
+msgstr "(HACK) Ignora le eccezioni TLB emulate: potrebbe correggere alcune romhack difettose. Questa opzione potrebbe essere rimossa in futuro."
 
 msgctxt "#30103"
 msgid "Don't Ignore"
-msgstr ""
+msgstr "Non ignorare"
 
 msgctxt "#30104"
 msgid "Ignore TLB Exceptions if not using TLB"
-msgstr ""
+msgstr "Ignora le eccezioni TLB se non si usa il TLB"
 
 msgctxt "#30105"
 msgid "Always Ignore TLB Exceptions"
-msgstr ""
+msgstr "Ignora sempre le eccezioni TLB"
 
 msgctxt "#30106"
 msgid "Count per Op is used to approximate the Counter reg, 0 will use the embedded Database (or default to 2). Changing this will break stuff!"
-msgstr ""
+msgstr "Count per Op serve ad approssimare il registro Counter; 0 userà il database incorporato (o in mancanza 2). Modificarlo causerà problemi!"
 
 msgctxt "#30107"
 msgid "Denominator for Count per Op (allowing sub-1 Count per Op in practice). Changing this can break stuff!"
-msgstr ""
+msgstr "Denominatore per Count per Op (consente in pratica valori inferiori a 1). Modificarlo può causare problemi!"
 
 msgctxt "#30108"
 msgid "Pak/Controller Options"
-msgstr ""
+msgstr "Opzioni Pak/controller"
 
 msgctxt "#30109"
 msgid "Configure Core Pak/Controller Options."
-msgstr ""
+msgstr "Configura le opzioni di Core Pak/controller."
 
 msgctxt "#30110"
 msgid "Size of the non responsive area around an analog stick."
-msgstr ""
+msgstr "Dimensione dell'area non reattiva attorno a uno levetta analogica."
 
 msgctxt "#30111"
 msgid "Adjust how far the stick needs to be moved to reach its max value."
-msgstr ""
+msgstr "Regola di quanto va spostato lo stick per raggiungere il valore massimo."
 
 msgctxt "#30112"
 msgid "Select Right C Button mapping."
-msgstr ""
+msgstr "Seleziona l'associazione del pulsante C destra."
 
 msgctxt "#30113"
 msgid "Select Left C Button mapping."
-msgstr ""
+msgstr "Seleziona l'associazione del pulsante C sinistra."
 
 msgctxt "#30114"
 msgid "Select Down C Button mapping."
-msgstr ""
+msgstr "Seleziona l'associazione del pulsante C giù."
 
 msgctxt "#30115"
 msgid "Select Up C Button mapping."
-msgstr ""
+msgstr "Seleziona l'associazione del pulsante C su."
 
 msgctxt "#30116"
 msgid "Use an alternate control scheme, useful for some 3rdparty controllers."
-msgstr ""
+msgstr "Usa uno schema di controllo alternativo, utile per alcuni controller di terze parti."
 
 msgctxt "#30117"
 msgid "Select Player 1 Controller Pak."
-msgstr ""
+msgstr "Seleziona il Controller Pak del giocatore 1."
 
 msgctxt "#30118"
 msgid "Select Player 2 Controller Pak."
-msgstr ""
+msgstr "Seleziona il Controller Pak del giocatore 2."
 
 msgctxt "#30119"
 msgid "Select Player 3 Controller Pak."
-msgstr ""
+msgstr "Seleziona il Controller Pak del giocatore 3."
 
 msgctxt "#30120"
 msgid "Select Player 4 Controller Pak."
-msgstr ""
+msgstr "Seleziona il Controller Pak del giocatore 4."
 
 msgctxt "#30121"
 msgid "Configure GLideN64 Options."
-msgstr ""
+msgstr "Configura le opzioni di GLideN64."
 
 msgctxt "#30122"
 msgid "(GLN64) Select Render Viewport dimensions (4:3)."
-msgstr ""
+msgstr "(GLN64) Seleziona le dimensioni del viewport di rendering (4:3)."
 
 msgctxt "#30123"
 msgid "(GLN64) Select Render Viewport dimensions for wider resolutions."
-msgstr ""
+msgstr "(GLN64) Seleziona le dimensioni del viewport di rendering per risoluzioni più ampie."
 
 msgctxt "#30124"
 msgid "640x360 (16:9)"
-msgstr ""
+msgstr "640x360 (16:9)"
 
 msgctxt "#30125"
 msgid "960x540 (16:9)"
-msgstr ""
+msgstr "960x540 (16:9)"
 
 msgctxt "#30126"
 msgid "1280x720 (16:9)"
-msgstr ""
+msgstr "1280x720 (16:9)"
 
 msgctxt "#30127"
 msgid "1706x720 (64:27)"
-msgstr ""
+msgstr "1706x720 (64:27)"
 
 msgctxt "#30128"
 msgid "1366x768 (16:9)"
-msgstr ""
+msgstr "1366x768 (16:9)"
 
 msgctxt "#30129"
 msgid "1920x810 (64:27)"
-msgstr ""
+msgstr "1920x810 (64:27)"
 
 msgctxt "#30130"
 msgid "1920x1080 (16:9)"
-msgstr ""
+msgstr "1920x1080 (16:9)"
 
 msgctxt "#30131"
 msgid "2560x1080 (64:27)"
-msgstr ""
+msgstr "2560x1080 (64:27)"
 
 msgctxt "#30132"
 msgid "2560x1440 (16:9)"
-msgstr ""
+msgstr "2560x1440 (16:9)"
 
 msgctxt "#30133"
 msgid "3414x1440 (64:27)"
-msgstr ""
+msgstr "3414x1440 (64:27)"
 
 msgctxt "#30134"
 msgid "3840x2160 (16:9)"
-msgstr ""
+msgstr "3840x2160 (16:9)"
 
 msgctxt "#30135"
 msgid "4096x2160 (17:9)"
-msgstr ""
+msgstr "4096x2160 (17:9)"
 
 msgctxt "#30136"
 msgid "5120x1440 (32:9)"
-msgstr ""
+msgstr "5120x1440 (32:9)"
 
 msgctxt "#30137"
 msgid "5120x2160 (64:27)"
-msgstr ""
+msgstr "5120x2160 (64:27)"
 
 msgctxt "#30138"
 msgid "7680x3240 (64:27)"
-msgstr ""
+msgstr "7680x3240 (64:27)"
 
 msgctxt "#30139"
 msgid "7680x4320 (16:9)"
-msgstr ""
+msgstr "7680x4320 (16:9)"
 
 msgctxt "#30140"
 msgid "7680x2160 (32:9)"
-msgstr ""
+msgstr "7680x2160 (32:9)"
 
 msgctxt "#30141"
 msgid "10240x4320 (64:27)"
-msgstr ""
+msgstr "10240x4320 (64:27)"
 
 msgctxt "#30142"
 msgid "(GLN64) Select the aspect ratio. 'adjusted' means essentially Widescreen hacks."
-msgstr ""
+msgstr "(GLN64) Seleziona le proporzioni. 'Adattate' significa in sostanza hack per il widescreen."
 
 msgctxt "#30143"
 msgid "Original (4:3)"
-msgstr ""
+msgstr "Originale (4:3)"
 
 msgctxt "#30144"
 msgid "Wide (Stretched)"
-msgstr ""
+msgstr "Largo (stirato)"
 
 msgctxt "#30145"
 msgid "Wide (Adjusted)"
-msgstr ""
+msgstr "Largo (adattato)"
 
 msgctxt "#30146"
 msgid "(GLN64) Render at N times the native resolution."
-msgstr ""
+msgstr "(GLN64) Renderizza a N volte la risoluzione nativa."
 
 msgctxt "#30147"
 msgid "Disabled"
-msgstr ""
+msgstr "Disabilitato"
 
 msgctxt "#30148"
 msgid "1x"
-msgstr ""
+msgstr "1x"
 
 msgctxt "#30149"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "#30150"
 msgid "3x"
-msgstr ""
+msgstr "3x"
 
 msgctxt "#30151"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "#30152"
 msgid "5x"
-msgstr ""
+msgstr "5x"
 
 msgctxt "#30153"
 msgid "6x"
-msgstr ""
+msgstr "6x"
 
 msgctxt "#30154"
 msgid "7x"
-msgstr ""
+msgstr "7x"
 
 msgctxt "#30155"
 msgid "8x"
@@ -591,419 +591,419 @@ msgstr "8x"
 
 msgctxt "#30156"
 msgid "(GLN64) Use the Threaded Renderer, improves performance but increases input lag."
-msgstr ""
+msgstr "(GLN64) Usa il renderer multithread: migliora le prestazioni ma aumenta l'input lag."
 
 msgctxt "#30157"
 msgid "Enabled"
-msgstr ""
+msgstr "Abilitato"
 
 msgctxt "#30158"
 msgid "(GLN64) Select a Bilinear filtering method, 3point is the original system specific way."
-msgstr ""
+msgstr "(GLN64) Seleziona un metodo di filtraggio bilineare; 3 punti è il metodo originale specifico del sistema."
 
 msgctxt "#30159"
 msgid "(GLN64) Hybrid integer scaling filter, this can be slow with low-end GPUs."
-msgstr ""
+msgstr "(GLN64) Filtro di scalatura intera ibrido, può essere lento con GPU di fascia bassa."
 
 msgctxt "#30160"
 msgid "(GLN64) Applies dithering pattern to output image."
-msgstr ""
+msgstr "(GLN64) Applica uno schema di dithering all'immagine in uscita."
 
 msgctxt "#30161"
 msgid "(GLN64) Dither with color quantization."
-msgstr ""
+msgstr "(GLN64) Dithering con quantizzazione del colore."
 
 msgctxt "#30162"
 msgid "(GLN64) Dithering mode for image in RDRAM."
-msgstr ""
+msgstr "(GLN64) Modalità di dithering per l'immagine in RDRAM."
 
 msgctxt "#30163"
 msgid "Magic Square"
-msgstr ""
+msgstr "Quadrato magico"
 
 msgctxt "#30164"
 msgid "Blue Noise"
-msgstr ""
+msgstr "Rumore blu"
 
 msgctxt "#30165"
 msgid "(GLN64) Anti-Aliasing level (0 = disabled)."
-msgstr ""
+msgstr "(GLN64) Livello di anti-aliasing (0 = disabilitato)."
 
 msgctxt "#30166"
 msgid "(GLN64) Fast Approximate Anti-Aliasing shader, moderately blur textures (0 = disabled)."
-msgstr ""
+msgstr "(GLN64) Shader di anti-aliasing approssimato veloce (FXAA), sfoca moderatamente le texture (0 = disabilitato)."
 
 msgctxt "#30167"
 msgid "(GLN64) Calculate per-pixel Level Of Details to select texture mip levels and blend them with each other using LOD fraction."
-msgstr ""
+msgstr "(GLN64) Calcola per pixel i livelli di dettaglio (LOD) per selezionare i livelli mip delle texture e fonderli tra loro usando la frazione LOD."
 
 msgctxt "#30168"
 msgid "(GLN64) Frame/depth buffer emulation. Disabling it can shorten input lag for particular games, but also break some special effects."
-msgstr ""
+msgstr "(GLN64) Emulazione del frame/depth buffer. Disabilitarla può ridurre l'input lag in alcuni giochi, ma può anche rompere alcuni effetti speciali."
 
 msgctxt "#30169"
 msgid "(GLN64) Copy auxiliary buffers to RDRAM (fixes some Game artifacts like Paper Mario Intro)."
-msgstr ""
+msgstr "(GLN64) Copia i buffer ausiliari su RDRAM (corregge alcuni artefatti di gioco, come l'introduzione di Paper Mario)."
 
 msgctxt "#30170"
 msgid "(GLN64) Color buffer copy to RDRAM (Off will trade compatibility for Performance)."
-msgstr ""
+msgstr "(GLN64) Copia del buffer colore su RDRAM (con off si scambia compatibilità con prestazioni)."
 
 msgctxt "#30171"
 msgid "DoubleBuffer"
-msgstr ""
+msgstr "Doppio buffer"
 
 msgctxt "#30172"
 msgid "TripleBuffer"
-msgstr ""
+msgstr "Triplo buffer"
 
 msgctxt "#30173"
 msgid "(GLN64) Enable color buffer copy from RDRAM."
-msgstr ""
+msgstr "(GLN64) Abilita la copia del buffer colore da RDRAM."
 
 msgctxt "#30174"
 msgid "(GLN64) Depth buffer copy to RDRAM (Off will trade compatibility for Performance)."
-msgstr ""
+msgstr "(GLN64) Copia del buffer di profondità su RDRAM (con off si scambia compatibilità con prestazioni)."
 
 msgctxt "#30175"
 msgid "(GLN64) Render backgrounds mode (HLE only). One piece (fast), Stripped (precise)."
-msgstr ""
+msgstr "(GLN64) Modalità di rendering degli sfondi (solo HLE). Un pezzo (veloce), A strisce (preciso)."
 
 msgctxt "#30176"
 msgid "(GLN64) Standard per-vertex lighting when disabled. Slightly different rendering."
-msgstr ""
+msgstr "(GLN64) Illuminazione standard per vertice quando è disabilitata. Rendering leggermente diverso."
 
 msgctxt "#30177"
 msgid "(GLN64) Make texrect coordinates continuous to avoid black lines between them."
-msgstr ""
+msgstr "(GLN64) Rende continue le coordinate dei texrect per evitare linee nere tra di essi."
 
 msgctxt "#30178"
 msgid "(GLN64) Enables inaccurate texture coordinate calculations. This can improve performance and texture pack compatibity at the cost of accuracy."
-msgstr ""
+msgstr "(GLN64) Abilita calcoli imprecisi delle coordinate delle texture. Può migliorare le prestazioni e la compatibilità con i pacchetti di texture a scapito dell'accuratezza."
 
 msgctxt "#30179"
 msgid "(GLN64) Bound texture rectangle texture coordinates to the values they take in native resolutions. It prevents garbage due to fetching out of texture bounds, but can result in hard edges."
-msgstr ""
+msgstr "(GLN64) Limita le coordinate delle texture dei rettangoli di texture ai valori che assumono nelle risoluzioni native. Evita i residui dovuti al prelievo fuori dai limiti della texture, ma può produrre bordi netti."
 
 msgctxt "#30180"
 msgid "(GLN64) Render 2D texrects in native resolution to fix misalignment between parts of 2D image (example: Mario Kart driver selection portraits)."
-msgstr ""
+msgstr "(GLN64) Renderizza i texrect 2D alla risoluzione nativa per correggere il disallineamento tra parti dell'immagine 2D (esempio: i ritratti della selezione del pilota in Mario Kart)."
 
 msgctxt "#30181"
 msgid "(GLN64) Do not use shaders to emulate N64 blending modes. Works faster on slow GPU. Can cause glitches."
-msgstr ""
+msgstr "(GLN64) Non usa shader per emulare le modalità di blending del N64. Più veloce su GPU lente. Può causare glitch."
 
 msgctxt "#30182"
 msgid "(GLN64) Enable writing of fragment depth. Some mobile GPUs do not support it, thus it's optional. Leave enabled."
-msgstr ""
+msgstr "(GLN64) Abilita la scrittura della profondità dei frammenti. Alcune GPU mobili non la supportano, quindi è opzionale. Lasciala abilitata."
 
 msgctxt "#30183"
 msgid "(GLN64) Enable N64 depth compare instead of OpenGL standard one. Experimental, Fast mode will have more glitches."
-msgstr ""
+msgstr "(GLN64) Abilita il confronto di profondità del N64 al posto di quello standard di OpenGL. Sperimentale, la modalità veloce avrà più glitch."
 
 msgctxt "#30184"
 msgid "Off"
-msgstr ""
+msgstr "Disattivato"
 
 msgctxt "#30185"
 msgid "Fast"
-msgstr ""
+msgstr "Veloce"
 
 msgctxt "#30186"
 msgid "(GLN64) Use persistent storage for compiled shaders."
-msgstr ""
+msgstr "(GLN64) Usa un archivio persistente per gli shader compilati."
 
 msgctxt "#30187"
 msgid "(GLN64) Save texture cache to hard disk."
-msgstr ""
+msgstr "(GLN64) Salva la cache delle texture sul disco rigido."
 
 msgctxt "#30188"
 msgid "(GLN64) Crop black borders from the overscan region around the screen."
-msgstr ""
+msgstr "(GLN64) Ritaglia i bordi neri dall'area di overscan intorno allo schermo."
 
 msgctxt "#30189"
 msgid "(GLN64) Overscan Top Offset."
-msgstr ""
+msgstr "(GLN64) Offset superiore dell'overscan."
 
 msgctxt "#30190"
 msgid "(GLN64) Overscan Left Offset."
-msgstr ""
+msgstr "(GLN64) Offset sinistro dell'overscan."
 
 msgctxt "#30191"
 msgid "(GLN64) Overscan Right Offset."
-msgstr ""
+msgstr "(GLN64) Offset destro dell'overscan."
 
 msgctxt "#30192"
 msgid "(GLN64) Overscan Bottom Offset."
-msgstr ""
+msgstr "(GLN64) Offset inferiore dell'overscan."
 
 msgctxt "#30193"
 msgid "(GLN64) Limit High-Res textures size in VRAM (in MB, 0 = no limit)."
-msgstr ""
+msgstr "(GLN64) Limita la dimensione delle texture ad alta risoluzione nella VRAM (in MB, 0 = nessun limite)."
 
 msgctxt "#30194"
 msgid "(GLN64) Set Max texture cache size (in elements). Reduce it if you experience black textures leading to a crash."
-msgstr ""
+msgstr "(GLN64) Imposta la dimensione massima della cache delle texture (in elementi). Riducila se compaiono texture nere che portano a un crash."
 
 msgctxt "#30195"
 msgid "(GLN64) Select Texture Filtering mode."
-msgstr ""
+msgstr "(GLN64) Seleziona la modalità di filtraggio delle texture."
 
 msgctxt "#30196"
 msgid "(GLN64) Various Texture Filters ('As-Is' will just cache)."
-msgstr ""
+msgstr "(GLN64) Vari filtri per le texture ('Così com'è' si limita a metterle in cache)."
 
 msgctxt "#30197"
 msgid "(GLN64) Ignore filtering for Background Textures."
-msgstr ""
+msgstr "(GLN64) Ignora il filtraggio per le texture di sfondo."
 
 msgctxt "#30198"
 msgid "(GLN64) Enable High-Res Texture packs if available."
-msgstr ""
+msgstr "(GLN64) Abilita i pacchetti di texture ad alta risoluzione, se disponibili."
 
 msgctxt "#30199"
 msgid "(GLN64) Compress created texture caches."
-msgstr ""
+msgstr "(GLN64) Comprime le cache di texture create."
 
 msgctxt "#30200"
 msgid "(GLN64) This should be enabled unless it's a old RICE Texture pack."
-msgstr ""
+msgstr "(GLN64) Va abilitata, a meno che si tratti di un vecchio pacchetto di texture RICE."
 
 msgctxt "#30201"
 msgid "(GLN64) Use in addition to Texture cache, will use lazy loading and trade memory consumption against loading speeds."
-msgstr ""
+msgstr "(GLN64) Da usare in aggiunta alla cache delle texture: usa il caricamento differito e scambia consumo di memoria con velocità di caricamento."
 
 msgctxt "#30202"
 msgid "(GLN64) Use an alternative method for High-Res paletted textures CRC calculations."
-msgstr ""
+msgstr "(GLN64) Usa un metodo alternativo per il calcolo del CRC delle texture a palette ad alta risoluzione."
 
 msgctxt "#30203"
 msgid "(GLN64) Use in addition to High-Res textures, will use lazy loading and trade memory consumption against loading speeds."
-msgstr ""
+msgstr "(GLN64) Da usare in aggiunta alle texture ad alta risoluzione: usa il caricamento differito e scambia consumo di memoria con velocità di caricamento."
 
 msgctxt "#30204"
 msgid "(GLN64) Specifies INI Settings behaviour. This should really only contain essential options. Changing this can and will break ROM's, if the correct options aren't set manually. Some options may only be set via INI (fbInfoDisabled)."
-msgstr ""
+msgstr "(GLN64) Specifica il comportamento delle impostazioni INI. Dovrebbe contenere solo opzioni essenziali. Modificarlo può rompere le ROM se le opzioni corrette non vengono impostate manualmente. Alcune opzioni possono essere impostate solo tramite INI (fbInfoDisabled)."
 
 msgctxt "#30205"
 msgid "Prioritize INI over Core Options"
-msgstr ""
+msgstr "Dai priorità a INI rispetto alle opzioni del core"
 
 msgctxt "#30206"
 msgid "Prioritize Core Options over INI"
-msgstr ""
+msgstr "Dai priorità alle opzioni del core rispetto a INI"
 
 msgctxt "#30207"
 msgid "Disable INI"
-msgstr ""
+msgstr "Disabilita INI"
 
 msgctxt "#30208"
 msgid "Configure ParaLLEl-RDP Options."
-msgstr ""
+msgstr "Configura le opzioni di ParaLLEl-RDP."
 
 msgctxt "#30209"
 msgid "Enable full accuracy for CPU accessed frame buffers."
-msgstr ""
+msgstr "Abilita la massima accuratezza per i frame buffer a cui accede la CPU."
 
 msgctxt "#30210"
 msgid "Crop pixels around edge of screen."
-msgstr ""
+msgstr "Ritaglia i pixel intorno al bordo dello schermo."
 
 msgctxt "#30211"
 msgid "Allow VI divot filter, cleans up stray black pixels."
-msgstr ""
+msgstr "Consente il filtro divot VI, che elimina i pixel neri isolati."
 
 msgctxt "#30212"
 msgid "Allow VI gamma dither."
-msgstr ""
+msgstr "Consente il gamma dither VI."
 
 msgctxt "#30213"
 msgid "Allow VI anti-aliased fetch filter, smooths polygon edges."
-msgstr ""
+msgstr "Consente il filtro di prelievo anti-aliasing VI, che smussa i bordi dei poligoni."
 
 msgctxt "#30214"
 msgid "Allow VI bilinear scaling on scanout."
-msgstr ""
+msgstr "Consente la scalatura bilineare VI durante la scansione."
 
 msgctxt "#30215"
 msgid "Allow VI de-dither filter, recovers significant color depth."
-msgstr ""
+msgstr "Consente il filtro de-dither VI, che recupera una profondità di colore significativa."
 
 msgctxt "#30216"
 msgid "Apply internal upscaling factor."
-msgstr ""
+msgstr "Applica il fattore di upscaling interno."
 
 msgctxt "#30217"
 msgid "Super sample framebuffer effects. May introduce artifacts."
-msgstr ""
+msgstr "Supercampiona gli effetti del framebuffer. Può introdurre artefatti."
 
 msgctxt "#30218"
 msgid "Dither super sampled framebuffer effects."
-msgstr ""
+msgstr "Applica il dithering agli effetti del framebuffer supercampionato."
 
 msgctxt "#30219"
 msgid "Downscales output after VI, equivalent to SSAA."
-msgstr ""
+msgstr "Riduce la scala dell'uscita dopo il VI, equivalente a SSAA."
 
 msgctxt "#30220"
 msgid "Use native texture LOD computation when upscaling, effectively a LOD bias."
-msgstr ""
+msgstr "Usa il calcolo nativo del LOD delle texture durante l'ingrandimento, in pratica un bias del LOD."
 
 msgctxt "#30221"
 msgid "TEX_RECT primitives should generally be rendered at native resolution to avoid seams."
-msgstr ""
+msgstr "Le primitive TEX_RECT dovrebbero in genere essere renderizzate a risoluzione nativa per evitare giunture."
 
 msgctxt "#30222"
 msgid "Weave should only be used with 1x scaling factor and special CRT shaders."
-msgstr ""
+msgstr "Weave va usato solo con fattore di scala 1x e shader CRT speciali."
 
 msgctxt "#30223"
 msgid "Configure Angrylion Options."
-msgstr ""
+msgstr "Configura le opzioni di Angrylion."
 
 msgctxt "#30224"
 msgid "(AL) Select VI Overlay filtering. 'Filtered' is the original system rendering."
-msgstr ""
+msgstr "(AL) Seleziona il filtro della sovrapposizione VI. 'Filtrato' è il rendering originale del sistema."
 
 msgctxt "#30225"
 msgid "(AL) Select Sync level (trades accuracy for performance)."
-msgstr ""
+msgstr "(AL) Seleziona il livello di sincronizzazione (scambia accuratezza con prestazioni)."
 
 msgctxt "#30226"
 msgid "(AL) Default 'all threads' is prefered to have it match your Physical CPU Core count. '1' should behave as the original angrylion, possibly fixing some bugs."
-msgstr ""
+msgstr "(AL) Si consiglia il valore predefinito 'tutti i thread', in modo che corrisponda AL numero di core fisici della CPU. '1' dovrebbe comportarsi come l'angrylion originale, risolvendo forse alcuni bug."
 
 msgctxt "#30227"
 msgid "(AL) Hide overscan borders."
-msgstr ""
+msgstr "(AL) Nasconde i bordi di overscan."
 
 msgctxt "#30228"
 msgid "1500"
-msgstr ""
+msgstr "1500"
 
 msgctxt "#30229"
 msgid "2200"
-msgstr ""
+msgstr "2200"
 
 msgctxt "#30230"
 msgid "memory"
-msgstr ""
+msgstr "memoria"
 
 msgctxt "#30231"
 msgid "rumble"
-msgstr ""
+msgstr "vibrazione"
 
 msgctxt "#30232"
 msgid "transfer"
-msgstr ""
+msgstr "trasferimento"
 
 msgctxt "#30233"
 msgid "Bayer"
-msgstr ""
+msgstr "Bayer"
 
 msgctxt "#30234"
 msgid "Sync"
-msgstr ""
+msgstr "Sincronizzazione"
 
 msgctxt "#30235"
 msgid "Software"
-msgstr ""
+msgstr "Software"
 
 msgctxt "#30236"
 msgid "FromMem"
-msgstr ""
+msgstr "Dalla memoria"
 
 msgctxt "#30237"
 msgid "Force"
-msgstr ""
+msgstr "Forza"
 
 msgctxt "#30238"
 msgid "Unoptimized"
-msgstr ""
+msgstr "Non ottimizzato"
 
 msgctxt "#30239"
 msgid "Optimized"
-msgstr ""
+msgstr "Ottimizzato"
 
 msgctxt "#30240"
 msgid "Compatible"
-msgstr ""
+msgstr "Compatibile"
 
 msgctxt "#30241"
 msgid "Smooth filtering 1"
-msgstr ""
+msgstr "Filtraggio morbido 1"
 
 msgctxt "#30242"
 msgid "Smooth filtering 2"
-msgstr ""
+msgstr "Filtraggio morbido 2"
 
 msgctxt "#30243"
 msgid "Smooth filtering 3"
-msgstr ""
+msgstr "Filtraggio morbido 3"
 
 msgctxt "#30244"
 msgid "Smooth filtering 4"
-msgstr ""
+msgstr "Filtraggio morbido 4"
 
 msgctxt "#30245"
 msgid "Sharp filtering 1"
-msgstr ""
+msgstr "Filtraggio nitido 1"
 
 msgctxt "#30246"
 msgid "Sharp filtering 2"
-msgstr ""
+msgstr "Filtraggio nitido 2"
 
 msgctxt "#30247"
 msgid "As Is"
-msgstr ""
+msgstr "Così com'è"
 
 msgctxt "#30248"
 msgid "X2"
-msgstr ""
+msgstr "X2"
 
 msgctxt "#30249"
 msgid "X2SAI"
-msgstr ""
+msgstr "X2SAI"
 
 msgctxt "#30250"
 msgid "HQ2X"
-msgstr ""
+msgstr "HQ2X"
 
 msgctxt "#30251"
 msgid "HQ2XS"
-msgstr ""
+msgstr "HQ2XS"
 
 msgctxt "#30252"
 msgid "LQ2X"
-msgstr ""
+msgstr "LQ2X"
 
 msgctxt "#30253"
 msgid "LQ2XS"
-msgstr ""
+msgstr "LQ2XS"
 
 msgctxt "#30254"
 msgid "HQ4X"
-msgstr ""
+msgstr "HQ4X"
 
 msgctxt "#30255"
 msgid "2xBRZ"
-msgstr ""
+msgstr "2xBRZ"
 
 msgctxt "#30256"
 msgid "3xBRZ"
-msgstr ""
+msgstr "3xBRZ"
 
 msgctxt "#30257"
 msgid "4xBRZ"
-msgstr ""
+msgstr "4xBRZ"
 
 msgctxt "#30258"
 msgid "5xBRZ"
-msgstr ""
+msgstr "5xBRZ"
 
 msgctxt "#30259"
 msgid "6xBRZ"
-msgstr ""
+msgstr "6xBRZ"
 
 msgctxt "#30260"
 msgid "Synchronous RDP"
@@ -1035,15 +1035,15 @@ msgstr "Filtro dithering VI"
 
 msgctxt "#30267"
 msgid "Upscaling factor (restart)"
-msgstr "Fattore di upscaling (richiede riavvio)"
+msgstr "Fattore di upscaling (riavvio richiesto)"
 
 msgctxt "#30268"
 msgid "SSAA framebuffer effects (restart)"
-msgstr "Effetti framebuffer SSAA (richiede riavvio)"
+msgstr "Effetti framebuffer SSAA (riavvio richiesto)"
 
 msgctxt "#30269"
 msgid "Dither SSAA framebuffer effects (restart)"
-msgstr "Effetti framebuffer SSAA con dithering (richiede riavvio)"
+msgstr "Effetti framebuffer SSAA con dithering (riavvio richiesto)"
 
 msgctxt "#30270"
 msgid "Downsampling factor"

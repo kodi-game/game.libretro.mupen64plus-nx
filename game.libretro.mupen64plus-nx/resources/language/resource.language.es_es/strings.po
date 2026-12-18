@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.mupen64plus-nx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-16 21:23+0000\n"
+"PO-Revision-Date: 2026-12-18 18:21+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-mupen64plus-nx/es_es/>\n"
 "Language: es_es\n"
@@ -51,7 +51,7 @@ msgstr "Renderizador por Hilos"
 
 msgctxt "#30007"
 msgid "Bilinear filtering mode"
-msgstr "Modo de Filtrado Bilineal"
+msgstr "Modo de filtrado bilineal"
 
 msgctxt "#30008"
 msgid "Hybrid Filter"
@@ -87,7 +87,7 @@ msgstr "Emulación Framebuffer"
 
 msgctxt "#30016"
 msgid "Copy auxiliary buffers to RDRAM"
-msgstr "Copiar Búfers Auxiliares a RDRAM"
+msgstr "Copiar búfers auxiliares a RDRAM"
 
 msgctxt "#30017"
 msgid "Color buffer to RDRAM"
@@ -95,7 +95,7 @@ msgstr "Búfer de color a RDRAM"
 
 msgctxt "#30018"
 msgid "Depth buffer to RDRAM"
-msgstr "Búfer de Profundidad a RDRAM"
+msgstr "Búfer de profundidad a RDRAM"
 
 msgctxt "#30019"
 msgid "Background Mode"
@@ -103,7 +103,7 @@ msgstr "Modo de Fondo"
 
 msgctxt "#30020"
 msgid "Hardware per-pixel lighting"
-msgstr "Iluminación Hardware Por Píxel"
+msgstr "Iluminación por píxel por hardware"
 
 msgctxt "#30021"
 msgid "Continuous texrect coords"
@@ -111,11 +111,11 @@ msgstr "Coordenadas texRECT continuas"
 
 msgctxt "#30022"
 msgid "Enable inaccurate texture coordinates"
-msgstr "Activar Coordenadas de Textura Imprecisas"
+msgstr "Activar coordenadas de textura imprecisas"
 
 msgctxt "#30023"
 msgid "Enable native-res boundaries for texture coordinates"
-msgstr "Activar Límites de Resolución Nativa para las Coordenadas de Textura"
+msgstr "Activar límites de resolución nativa para las coordenadas de textura"
 
 msgctxt "#30024"
 msgid "Native res. 2D texrects"
@@ -123,11 +123,11 @@ msgstr "Res. Nativa 2D texrects"
 
 msgctxt "#30025"
 msgid "Less accurate blending mode"
-msgstr "Modo de Mezcla Menos Preciso"
+msgstr "Modo de mezcla menos preciso"
 
 msgctxt "#30026"
 msgid "GPU shader depth write"
-msgstr "Escritura de Profundidad del Sombreador de la GPU"
+msgstr "Escritura de profundidad del sombreador de la GPU"
 
 msgctxt "#30027"
 msgid "N64 Depth Compare"
@@ -167,11 +167,11 @@ msgstr "Límite Máx. VRAM de Alta Resolución"
 
 msgctxt "#30036"
 msgid "Max texture cache size"
-msgstr "Máx. Tamaño Caché de Textura"
+msgstr "Tamaño máx. de la caché de texturas"
 
 msgctxt "#30037"
 msgid "Texture filter"
-msgstr "Filtro de Textura"
+msgstr "Filtro de textura"
 
 msgctxt "#30038"
 msgid "Texture Enhancement"
@@ -179,7 +179,7 @@ msgstr "Mejora de Textura"
 
 msgctxt "#30039"
 msgid "Don't filter background textures"
-msgstr "No Filtrar Texturas de Fondo"
+msgstr "No filtrar texturas de fondo"
 
 msgctxt "#30040"
 msgid "Use High-Res textures"
@@ -1035,15 +1035,15 @@ msgstr "Filtro de difuminado VI"
 
 msgctxt "#30267"
 msgid "Upscaling factor (restart)"
-msgstr "Factor de reescalado (reinicio)"
+msgstr "Factor de reescalado (reiniciar)"
 
 msgctxt "#30268"
 msgid "SSAA framebuffer effects (restart)"
-msgstr "Efectos framebuffer SSAA (reinicio)"
+msgstr "Efectos de framebuffer SSAA (reiniciar)"
 
 msgctxt "#30269"
 msgid "Dither SSAA framebuffer effects (restart)"
-msgstr "Efectos de Difuminado SSAA (reinicio)"
+msgstr "Efectos de difuminado SSAA del framebuffer (reiniciar)"
 
 msgctxt "#30270"
 msgid "Downsampling factor"
